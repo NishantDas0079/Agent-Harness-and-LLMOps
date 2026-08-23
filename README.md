@@ -17,6 +17,9 @@
 
 ---
 
+Link for LOOP LIBRARY :- https://signals.forwardfuture.com/loop-library/
+Link for PROMPT LIBRARY :- https://prompts.chat/
+
 ## 📌 Why This Repo Exists
 
 If you've felt like the AI world moves at lightspeed — you're not wrong. Every week brings a new framework, a new acronym, a new "paradigm shift." This repo cuts through the noise and gives you a **clean, opinionated, beginner-friendly map** of the two ideas that actually matter for engineers building real AI systems today:
